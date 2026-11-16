@@ -1,17 +1,129 @@
 {
   "schemaVersion": 1,
-  "status": "scheduled",
+  "status": "complete",
   "window": {
     "start": "2026-11-09T17:34:00Z",
     "end": "2026-11-16T17:34:00Z",
     "reportAt": "2026-11-16T18:19:52Z"
   },
   "pilot": {
-    "Gold": {"closed": 6, "wins": 2, "net": -3.2472, "max_drawdown": 3.409, "unresolved_exit": 0},
-    "WTI oil": {"closed": 8, "wins": 3, "net": -5.1806, "max_drawdown": 5.7693, "unresolved_exit": 1},
-    "Silver": {"closed": 6, "wins": 3, "net": -2.2777, "max_drawdown": 2.5092, "unresolved_exit": 0},
-    "GBP/USD": {"closed": 4, "wins": 3, "net": -2.1275, "max_drawdown": 3.2705, "unresolved_exit": 0},
-    "EUR/USD": {"closed": 5, "wins": 2, "net": -0.0824, "max_drawdown": 2.7454, "unresolved_exit": 0}
+    "Gold": {
+      "closed": 6,
+      "wins": 2,
+      "net": -3.2472,
+      "max_drawdown": 3.409,
+      "unresolved_exit": 0
+    },
+    "WTI oil": {
+      "closed": 8,
+      "wins": 3,
+      "net": -5.1806,
+      "max_drawdown": 5.7693,
+      "unresolved_exit": 1
+    },
+    "Silver": {
+      "closed": 6,
+      "wins": 3,
+      "net": -2.2777,
+      "max_drawdown": 2.5092,
+      "unresolved_exit": 0
+    },
+    "GBP/USD": {
+      "closed": 4,
+      "wins": 3,
+      "net": -2.1275,
+      "max_drawdown": 3.2705,
+      "unresolved_exit": 0
+    },
+    "EUR/USD": {
+      "closed": 5,
+      "wins": 2,
+      "net": -0.0824,
+      "max_drawdown": 2.7454,
+      "unresolved_exit": 0
+    }
   },
-  "results": null
+  "results": {
+    "Gold": {
+      "markets": 447,
+      "windows_with_quotes": 447,
+      "windows_with_signal_inputs": 441,
+      "entries": 292,
+      "closed": 282,
+      "wins": 140,
+      "losses": 141,
+      "flat": 1,
+      "unresolved_exit": 10,
+      "timed_out": 104,
+      "observed_exit_gaps": 0,
+      "net": -86.7532,
+      "net_exit_1c_worse": -106.8603,
+      "max_drawdown": 87.86
+    },
+    "WTI oil": {
+      "markets": 496,
+      "windows_with_quotes": 496,
+      "windows_with_signal_inputs": 435,
+      "entries": 316,
+      "closed": 307,
+      "wins": 152,
+      "losses": 155,
+      "flat": 0,
+      "unresolved_exit": 9,
+      "timed_out": 145,
+      "observed_exit_gaps": 0,
+      "net": -61.7782,
+      "net_exit_1c_worse": -83.7649,
+      "max_drawdown": 69.7974
+    },
+    "Silver": {
+      "markets": 447,
+      "windows_with_quotes": 447,
+      "windows_with_signal_inputs": 411,
+      "entries": 273,
+      "closed": 266,
+      "wins": 139,
+      "losses": 127,
+      "flat": 0,
+      "unresolved_exit": 7,
+      "timed_out": 102,
+      "observed_exit_gaps": 0,
+      "net": -86.7264,
+      "net_exit_1c_worse": -106.0077,
+      "max_drawdown": 88.612
+    },
+    "GBP/USD": {
+      "markets": 471,
+      "windows_with_quotes": 471,
+      "windows_with_signal_inputs": 457,
+      "entries": 31,
+      "closed": 31,
+      "wins": 17,
+      "losses": 14,
+      "flat": 0,
+      "unresolved_exit": 0,
+      "timed_out": 17,
+      "observed_exit_gaps": 0,
+      "net": 0.2235,
+      "net_exit_1c_worse": -1.6974,
+      "max_drawdown": 5.4918
+    },
+    "EUR/USD": {
+      "markets": 471,
+      "windows_with_quotes": 471,
+      "windows_with_signal_inputs": 456,
+      "entries": 48,
+      "closed": 44,
+      "wins": 23,
+      "losses": 21,
+      "flat": 0,
+      "unresolved_exit": 4,
+      "timed_out": 21,
+      "observed_exit_gaps": 0,
+      "net": -12.2336,
+      "net_exit_1c_worse": -14.8093,
+      "max_drawdown": 14.7936
+    }
+  },
+  "publishedAt": "2026-11-16T18:39:04Z"
 }
